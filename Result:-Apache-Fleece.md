@@ -1,4 +1,4 @@
-iMac 2,66 GH Core i5-750 (4 Cores)
-OS X 10.9
-Oracle Java 1.7.0_45
-fleece-core-1.0-SNAPSHOT
+* iMac 2,66 GH Core i5-750 (4 Cores)
+* OS X 10.9
+* Oracle Java 1.7.0_45
+* fleece-core-1.0-SNAPSHOT
