@@ -16,6 +16,7 @@ Parsing speed: 55018 bytes/ms
 Parsing speed: 55069197 bytes/sec
 Parsing speed: 53778 kbytes/sec
 Parsing speed: 52 mb/sec
+Parsing speed: 420 mbit/sec
 </pre>
 
 
